@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Telas largas (tablets / dobráveis abertos) -->
+    <dimen name="detail_banner_height">300dp</dimen>
+</resources>
